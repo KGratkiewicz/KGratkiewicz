@@ -25,7 +25,6 @@ Outside of regular engineering work, I also teach at a university and at school 
 - artificial intelligence,
 - simulation,
 - graph theory,
-- networks.
 
 ## How I work
 
